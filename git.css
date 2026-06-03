@@ -1,0 +1,10 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: bisque;
+}
+ul li{
+    display: flex;
+    justify-content: space-between;
+    text-decoration: none;
+}
